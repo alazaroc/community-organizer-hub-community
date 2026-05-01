@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 General discussion / questions
+    url: https://github.com/alazaroc/community-organizer-hub-community/discussions
+    about: For questions, ideas, or general feedback — use Discussions instead of opening an issue.
